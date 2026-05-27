@@ -1,0 +1,66 @@
+Video size: 1024x1024
+
+=== Roofline Analysis (ICGN Iteration) ===
+GPU: Tesla V100-DGXS-32GB (SM: 80, Clock: 1.53 GHz)
+Peak Bandwidth: 898.05 GB/s, Peak Compute: ~7833.60 GFLOPS
+Kernel: ICGN_Iteration
+  Time: 0.177 ms
+  FLOPS: 2.57e+07, Bytes: 9.19e+07
+  Compute Intensity: 0.28 FLOPS/byte
+  Achieved: 145.23 GFLOPS, 518.88 GB/s
+  Efficiency: 1.9% compute, 57.8% bandwidth
+  Bound: MEMORY
+==========================================
+
+  [Re-referencing at frame 8]
+  [Re-referencing at frame 16]
+  [Re-referencing at frame 24]
+  [Re-referencing at frame 32]
+Frame 33: 159.57 FPS (frame time: 6.27 ms)
+  [Re-referencing at frame 40]
+  [Re-referencing at frame 48]
+  [Re-referencing at frame 56]
+  [Re-referencing at frame 64]
+Frame 67: 180.72 FPS (frame time: 5.53 ms)
+  [Re-referencing at frame 72]
+  [Re-referencing at frame 80]
+  [Re-referencing at frame 88]
+  [Re-referencing at frame 96]
+Frame 101: 180.72 FPS (frame time: 5.53 ms)
+  [Re-referencing at frame 104]
+  [Re-referencing at frame 112]
+  [Re-referencing at frame 120]
+  [Re-referencing at frame 128]
+Frame 135: 185.19 FPS (frame time: 5.40 ms)
+  [Re-referencing at frame 136]
+  [Re-referencing at frame 144]
+  [Re-referencing at frame 152]
+  [Re-referencing at frame 160]
+  [Re-referencing at frame 168]
+Frame 170: 170.45 FPS (frame time: 5.87 ms)
+  [Re-referencing at frame 176]
+  [Re-referencing at frame 184]
+  [Re-referencing at frame 192]
+  [Re-referencing at frame 200]
+Frame 204: 188.68 FPS (frame time: 5.30 ms)
+  [Re-referencing at frame 208]
+  [Re-referencing at frame 216]
+  [Re-referencing at frame 224]
+  [Re-referencing at frame 232]
+Frame 238: 179.64 FPS (frame time: 5.57 ms)
+  [Re-referencing at frame 240]
+  [Re-referencing at frame 248]
+  [Re-referencing at frame 256]
+  [Re-referencing at frame 264]
+  [Re-referencing at frame 272]
+Frame 273: 173.41 FPS (frame time: 5.77 ms)
+  [Re-referencing at frame 280]
+  [Re-referencing at frame 288]
+  [Re-referencing at frame 296]
+  [Re-referencing at frame 304]
+Frame 307: 167.60 FPS (frame time: 5.97 ms)
+  [Re-referencing at frame 312]
+  [Re-referencing at frame 320]
+  [Re-referencing at frame 328]
+Video ended at frame 334
+Average FPS: 199.046

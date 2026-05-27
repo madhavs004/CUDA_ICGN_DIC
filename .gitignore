@@ -1,0 +1,32 @@
+# Build directories
+build/
+dist/
+out/
+third_party/ 
+.vscode/
+.venv/
+__pycache__/
+.cph/
+
+
+
+# C/C++ compiled files
+*.o
+*.out
+*.elf
+*.bin
+*.json
+*.avi
+*.png
+*.MP4
+*.mp4 
+*.mpg 
+
+
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+
+# Logs
+*.log
